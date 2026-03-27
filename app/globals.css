@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --background: #000000;
+  --foreground: #f8fafc;
+  --panel: rgba(10, 10, 10, 0.72);
+  --panel-border: rgba(255, 255, 255, 0.08);
+  --accent: #7dd3fc;
+  --accent-strong: #22d3ee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  font-family: Bahnschrift, "Trebuchet MS", "Arial Narrow", sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(125, 211, 252, 0.35);
+}
